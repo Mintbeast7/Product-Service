@@ -3,7 +3,14 @@ spring:
     name: product-service
 
   config:
-    import: "optional:configserver:http://localhost:8877"
+    import: "optional:configserver:http://config-container:8888"
 
   profiles:
     active: dev
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-container:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
