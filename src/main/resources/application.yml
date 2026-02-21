@@ -3,7 +3,7 @@ spring:
     name: product-service
 
   config:
-    import: "optional:configserver:http://config-container:8888"
+    import: "optional:configserver:http://config-container:8877"
 
   profiles:
     active: dev
